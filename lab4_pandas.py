@@ -46,7 +46,7 @@ print(df.nlargest(3, "qty")[["product", "qty"]])'''
 # TASK 3: ANALYSE THE SHOP
 # =====================================
 
-'''print("\n========== TASK 3 ==========")
+print("\n========== TASK 3 ==========")
 import pandas as pd
 import numpy as np
 # 3a: Create revenue column and print total revenue
@@ -97,7 +97,7 @@ df["size"] = np.where(
 )
 
 print("\n3f: Count of Big and Small Orders")
-print(df["size"].value_counts())'''
+print(df["size"].value_counts())
 
 # =====================================
 # TASK 4: CLEAN MESSY DATA
@@ -106,7 +106,7 @@ print(df["size"].value_counts())'''
 print("\n========== TASK 4 ==========")
 
 # 4a: Read messy CSV file and check missing values
-m = pd.read_csv("sales_messy (1).csv")
+'''m = pd.read_csv("sales_messy (1).csv")
 
 print("\n4a: Missing Values")
 print(m.isna().sum())
@@ -142,4 +142,4 @@ print(m.shape)
 # 4g: Save cleaned data into a new CSV file
 m.to_csv("sales_clean.csv", index=False)
 
-print("\nCleaned file saved successfully!")
+print("\nCleaned file saved successfully!")'''
