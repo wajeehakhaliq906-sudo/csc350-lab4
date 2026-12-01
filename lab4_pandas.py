@@ -7,7 +7,7 @@ print(df.describe().loc[["mean","max"]].round(1))
 #                Task 1
 # =======================================
 #import pandas as pd
-print("\nTask 1\n")
+'''print("\nTask 1\n")
 print("\n->1a")
 #1a
 df = pd.read_csv("sales.csv")
@@ -21,11 +21,11 @@ print("\n->1c")
 print(df.describe().round(1))
 print("\n->1d")
 #1d
-print(df["product"].nunique())
+print(df["product"].nunique())'''
 # =======================================
 #                Task 2
 # =======================================
-'''print("\nTask 2\n")
+print("\nTask 2\n")
 print("\n->2a")
 #2a
 print(df[["product","qty"]].head(3))
@@ -40,7 +40,7 @@ print("\n->2d")
 print(df[(df["category"] == "Electronics") & (df["price"] > 1000)][["product","city","price"]])
 print("\n->2e")
 #2e
-print(df.nlargest(3, "qty")[["product", "qty"]])'''
+print(df.nlargest(3, "qty")[["product", "qty"]])
 # =======================================
 #                Task 3 
 # =======================================
