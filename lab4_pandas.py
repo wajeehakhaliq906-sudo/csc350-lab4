@@ -1,12 +1,12 @@
-'''import pandas as pd
+import pandas as pd
 df = pd.read_csv("sales.csv")
 print(df.shape)
 print(df["city"].nunique())
-print(df.describe().loc[["mean","max"]].round(1))'''
+print(df.describe().loc[["mean","max"]].round(1))
 # =======================================
 #                Task 1
 # =======================================
-import pandas as pd
+#import pandas as pd
 print("\nTask 1\n")
 print("\n->1a")
 #1a
